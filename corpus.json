@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/patagones/acts",
+ "path": "argentina/buenos-aires/patagones/acts",
+ "acts": 231,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Patagones (SIBOM)",
+ "name": "Patagones",
+ "code": "AR-B-PATAGONES",
+ "language": "es",
+ "coverage": "231 acts, 231 dated versions from 2024-11-08 to 2026-10-22; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2024-11-08",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Boletín Oficial Municipal de Patagones (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
